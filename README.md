@@ -1,6 +1,6 @@
 # 🪟 Projeto Modal Nativo com `<dialog>`
 Um projeto front-end simples e elegante demonstrando o uso da tag HTML5 nativa `<dialog>` para criação de modais, com suporte a fechamento ao clicar no backdrop (fundo escuro).
-
+acesse ao projeto: https://ronaldomelo116.github.io/exemplo-de-modal/
 ## 🚀 Funcionalidades
 - **Semântico e Acessível:** Utiliza a tag `<dialog>` recomendada pela W3C, que já gerencia o foco e a sobreposição de forma nativa.
 - **Fechamento Inteligente:** O modal pode ser fechado pelo botão interno ou clicando na área escura externa (backdrop).
