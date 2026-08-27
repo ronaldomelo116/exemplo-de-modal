@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+  background: rgba(0, 0, 0, 0.88);
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: lightblue;
+}
+.modal1 {
+  width: 100vw;
+  height: 100vh;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal2 {
+  justify-items: center;
+  width: 500px;
+  height: 200px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 10px 7px 13px -1px rgba(0, 0, 0, 0.48);
+  -webkit-box-shadow: 10px 7px 13px -1px rgba(0, 0, 0, 0.48);
+  margin-inline: auto;
+  top: 100px;
+}
+
+.modal2::backdrop {
+  background: rgba(42, 165, 42, 0.4);
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+p {
+  color: blue;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.btn-modal {
+  font-size: 40px;
+  margin: 10px;
+  padding: 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: brown;
+  box-shadow: 10px 7px 13px -1px rgba(0, 0, 0, 0);
+  color: beige;
+  cursor: pointer;
+}
+
+.btn-modal:hover {
+  background-color: rgba(165, 42, 42, 0.8);
+  box-shadow: inset 0px 2px 18px 5px rgba(0, 0, 0, 0.4);
+}
+.btn-modal:active {
+transform: translateY(2px);
+}
+
+.btn-modal2 {
+  width: 200px;
+  display: block;
+  font-size: 20px;
+  margin: 20px auto;
+  padding: 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: green;
+  box-shadow: 10px 7px 13px -1px rgba(0, 0, 0, 0);
+  color: beige;
+  cursor: pointer;
+}
+
+.btn-modal2:hover {
+  background-color: rgba(42, 165, 42, 0.8);
+  box-shadow: 0px 2px 18px 5px rgba(42, 165, 42, 0.4);
+}
+
+.btn-modal2:active {
+transform: translateY(2px);
+}
