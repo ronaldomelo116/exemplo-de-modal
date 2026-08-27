@@ -37,3 +37,31 @@ Para evitar que cliques em áreas vazias *dentro* da caixa do modal acionem o fe
 
 ---
 *Projeto desenvolvido para fins de estudo e aplicação de boas práticas em HTML5 e Vanilla JS.*
+
+
+## Aqui estão 5 exemplos práticos de onde você usaria esse projeto no mundo real:
+
+1. Formulário de Login ou Cadastro
+Em vez de enviar o usuário para uma nova página (ex: login.html), você coloca os campos de e-mail e senha dentro do modal.
+
+Como ficaria: O usuário clica em "Entrar" no cabeçalho do site, o modal se abre escurecendo o fundo, ele digita os dados e loga, tudo sem sair da página principal.
+
+2. Confirmação de Ações Críticas (Avisos)
+Quando o usuário vai fazer algo que não tem volta, o modal serve como uma trava de segurança.
+
+Como ficaria: O usuário clica em "Excluir minha conta". O modal se abre com o título: "Você tem certeza?" e dois botões: um vermelho ("Sim, excluir") e um cinza ("Cancelar" - que acionaria o modalAberto.close()).
+
+3. "Quick View" (Visualização Rápida) em Lojas Virtuais
+Sabe quando você está vendo uma lista de produtos em um e-commerce e clica em um botão "Espiar" ou "Ver Detalhes"?
+
+Como ficaria: O modal abre contendo a foto do produto ampliada, o preço, uma breve descrição e o botão "Adicionar ao Carrinho". Isso evita que o cliente tenha que carregar a página inteira do produto.
+
+4. Captura de E-mails (Newsletter / Isca Digital)
+Muito comum em blogs e sites de marketing.
+
+Como ficaria: Quando o usuário rola a página ou tenta fechar a aba, o modal aparece dizendo: "Gostou do conteúdo? Insira seu e-mail para receber nosso e-book gratuito!" com um campo de input e um botão de envio.
+
+5. Exibição de Termos de Uso ou Políticas de Privacidade
+Textos longos e chatos podem quebrar o design da sua página.
+
+Como ficaria: Na tela de cadastro, você coloca uma caixinha de seleção "Li e aceito os Termos de Uso", onde "Termos de Uso" é um link. Ao clicar no link, o modal abre com todo o texto jurídico dentro, permitindo que o usuário role apenas o conteúdo do modal.
