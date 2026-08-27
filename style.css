@@ -6,7 +6,7 @@
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
@@ -31,7 +31,7 @@ h1 {
 .modal2 {
   justify-items: center;
   width: 500px;
-  height: 200px;
+  height: 500px;
   border: none;
   border-radius: 10px;
   box-shadow: 10px 7px 13px -1px rgba(0, 0, 0, 0.48);
@@ -54,6 +54,11 @@ p {
   font-style: italic;
 }
 
+img {
+  width: 300px;
+  border-radius: 10px;
+}
+
 .btn-modal {
   font-size: 40px;
   margin: 10px;
@@ -71,7 +76,7 @@ p {
   box-shadow: inset 0px 2px 18px 5px rgba(0, 0, 0, 0.4);
 }
 .btn-modal:active {
-transform: translateY(2px);
+  transform: translateY(2px);
 }
 
 .btn-modal2 {
@@ -94,5 +99,5 @@ transform: translateY(2px);
 }
 
 .btn-modal2:active {
-transform: translateY(2px);
+  transform: translateY(2px);
 }
